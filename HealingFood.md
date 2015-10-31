@@ -19,4 +19,4 @@ A complete config file will be created when this plugin is loaded for the first 
 * absorptionLength -(int)- the number of ticks the absorption effect should last ( 20 ticks per sec). If this is set to a negative number or zero, the absorption effect will never be applied.
 * ambient -(bool)- If true, this will make the particles more transparent.
 * particles -(bool)- If false, no potion particles will be displayed.
-* foodList -(Map<String, int>)- map of all the food currently as the key and an amount of 'saturation' as the value. Increase this value if you want a food to heal more. 
+* foodList -(Map)- map of all the food currently as the key and an amount of 'saturation' as the value. Increase this value if you want a food to heal more. 
