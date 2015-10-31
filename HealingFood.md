@@ -8,6 +8,7 @@ Another purpose of this plugin is to easy a player into the hard-core survival (
 
 **Permissions:**  
 
+* HealingFood.* - grants all the permissions below
 * HealingFood.regen - grants the ability to regenerate health by consuming food
 * HealingFood.absorb - grants the ability to receive the status effect of absorption if the regeneration will exceed the maximum health
 
