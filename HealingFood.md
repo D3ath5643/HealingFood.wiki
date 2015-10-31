@@ -7,8 +7,8 @@ Yes, I know this feature will be in Minecraft versions 1.9+, but using this plug
 
 **Permissions:**  
 
-HealingFood.regen - grants the ability to regenerate health by consuming food
-HealingFood.absorb - grants the ability to receive the status effect of absorption if the regeneration will exceed the maximum health
+* HealingFood.regen - grants the ability to regenerate health by consuming food
+* HealingFood.absorb - grants the ability to receive the status effect of absorption if the regeneration will exceed the maximum health
 
 **Config:**  
 
