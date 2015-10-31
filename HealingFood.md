@@ -4,6 +4,7 @@ It is a Bukkit plugin which allows food to regenerate health whenever consumed. 
 
 Yes, I know this feature will be in Minecraft versions 1.9+, but using this plugin can grant support this feature for many version pre-1.9. However, unlike the 1.9 feature, this plugin comes with an extensive amount of customization for each food source. If you wanted a spider eye to heal 40 health, you can do that with this plugin.
 
+Another purpose of this plugin is to easy a player into the hard-core survival (no passive regen). However, this plugin could serve as a way to increase difficulty on a server.
 
 **Permissions:**  
 
