@@ -12,4 +12,11 @@ Yes, I know this feature will be in Minecraft versions 1.9+, but using this plug
 
 **Config:**  
 
-A complete config file will be created when this plugin is loaded for the first time. This means you only need to alter the values of a key to customize this plugin.
+A complete config file will be created when this plugin is loaded for the first time. This means you only need to alter the values of a key to customize this plugin, but here is a detailed description for each key.
+
+* regenLevel -(int)- the regeneration level applied whenever food is consumed
+* saturationToHealthRatio -(int)- the amount of saturation (which is supplied under foodList) need to regen one health
+* absorptionLength -(int)- the number of ticks the absorption effect should last ( 20 ticks per sec). If this is set to a negative number or zero, the absorption effect will never be applied.
+* ambient -(bool)- If true, this will make the particles more transparent.
+* particles -(bool)- If false, no potion particles will be displayed.
+* foodList -(Map<String, int>)- map of all the food currently as the key and an amount of 'saturation' as the value. Increase this value if you want a food to heal more. 
