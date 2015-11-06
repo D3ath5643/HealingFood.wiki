@@ -8,19 +8,29 @@ Another purpose of this plugin is to easy a player into the hard-core survival (
 
 **Permissions:**  
 
-* HealingFood.* - grants all the permissions below
-* HealingFood.regen - grants the ability to regenerate health by consuming food
-* HealingFood.absorb - grants the ability to receive the status effect of absorption if the regeneration will exceed the maximum health
+* **HealingFood.* ** - grants all the permissions below
+
+* **HealingFood.regen** - grants the ability to regenerate health by consuming food
+
+* **HealingFood.absorb** - grants the ability to receive the status effect of absorption if the regeneration will exceed the maximum health
+
 
 **Config:**  
 
 A complete config file will be created when this plugin is loaded for the first time. This means you only need to alter the values of a key to customize this plugin, but here is a detailed description for each key.
 
-* regenLevel -(int)- the regeneration level applied whenever food is consumed
-*requireHungerLevel -(int)- the minimum hunger need to get the regeneration and absorption. Set this value to zero if you want any hunger level to heal. In order to not disable the features of this plugin this integer should be between 0 and 20.
-* saturationToHealthRatio -(int)- the amount of saturation (which is supplied under foodList) need to regen one health
-* absorptionLength -(int)- the number of ticks the absorption effect should last ( 20 ticks per sec). If this is set to a negative number or zero, the absorption effect will never be applied.
-* ambient -(bool)- If true, this will make the particles more transparent.
-* particles -(bool)- If false, no potion particles will be displayed.
-* saturationList -(Map of String, int)- map of all the food currently as the key and an amount of 'saturation' as the value. Increase this value if you want a food to heal more. 
-* hungerList -(Map of String, int)- map of all the food currently as the key and an amount of hunger restored as the value. Increase this value if you want a food to heal more. 
+* **regenLevel** -(int)- the regeneration level applied whenever food is consumed
+
+* **requireHungerLevel** -(int)- the minimum hunger need to get the regeneration and absorption. Set this value to zero if you want any hunger level to heal. In order to not disable the features of this plugin this integer should be between 0 and 20.
+
+* **saturationToHealthRatio** -(int)- the amount of saturation (which is supplied under foodList) need to regen one health
+
+* **absorptionLength** -(int)- the number of ticks the absorption effect should last ( 20 ticks per sec). If this is set to a negative number or zero, the absorption effect will never be applied.
+
+* **ambient** -(bool)- If true, this will make the particles more transparent.
+
+* **particles** -(bool)- If false, no potion particles will be displayed.
+
+* **saturationList** -(Map of String, int)- map of all the food currently as the key and an amount of 'saturation' as the value. Increase this value if you want a food to heal more. 
+
+* **hungerList** -(Map of String, int)- map of all the food currently as the key and an amount of hunger restored as the value. Increase this value if you want a food to heal more. 
