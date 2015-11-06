@@ -8,7 +8,7 @@ Another purpose of this plugin is to easy a player into the hard-core survival (
 
 **Permissions:**  
 
-* **HealingFood.* ** - grants all the permissions below
+* **HealingFood.*** - grants all the permissions below
 
 * **HealingFood.regen** - grants the ability to regenerate health by consuming food
 
